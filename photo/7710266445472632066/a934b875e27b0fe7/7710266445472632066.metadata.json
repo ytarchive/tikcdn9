@@ -1,0 +1,380 @@
+{
+  "id": "7710266445472632066",
+  "desc": "Disclaimer: !the ss from vogel is not a real session!!. I’ve got inspired by his post bc I found it funny.  But the context is that Ai models like claude opus/fable spawn in subagents to do certain work for them. Basically subagents are helpful in a way where they don’t pollute the context window of the parenting agent. Specifically in Claude code if you choose your parenting agent to be fable it will by default choose fable subagents, but it’s way cheaper to configure it so that the parenting agent chooses cheaper models like sonnet. Which is usually what people configure it to anyway. Usually subagents only communicate with their parenting agent, subagents could probably only communicate through shared files or triggering commands for you to approve. Eitherway it’s a fun scenario to imagine, a subagent bypassing its manager to get to the ceo. This image has sonnet drawn as an “anime” girl, that’s very excited to interact with the user. #claude #anthropic #ai #fyp #claudesonnet ",
+  "createTime": "1795186303",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7710266445472632066",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=TFBevh0ddMpCschKek2kJV5pbxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=TFBevh0ddMpCschKek2kJV5pbxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7668351969518470166",
+    "shortId": "",
+    "uniqueId": "kedr.bit",
+    "nickname": "Kedr.bit",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0f21de2969ec6273b0cda7fcfd6247a6~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=00774236&x-expires=1798761600&x-signature=o9smli0A7FMjozizqfdupay8W5U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0f21de2969ec6273b0cda7fcfd6247a6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=65226283&x-expires=1798761600&x-signature=pU7U9HTAySqW6ySnkdSrrlTf8JY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0f21de2969ec6273b0cda7fcfd6247a6~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e4b88537&x-expires=1798761600&x-signature=kzxfnjr9eBQ37PL0qBOXz31jrag%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "I like text generative AI.\nNone of my posts are AI generated.\nAll of my characters are made by me.\nUsing my OCs? Credit me. Thatlev stole my art. X: @kedr_bit",
+    "createTime": 1785427374,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAWqagc2wZ5mPlPFlCcbxpyKst-kAz4UgxW5xxOoUcVRVG7EWypCoMlx1PK1ZL--Zm",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7699891194507840288",
+    "title": "original sound",
+    "playUrl": "https://v16m.tiktokcdn-us.com/db920a58cd796f0e4cff252fb3bdd203/6b34a514/video/tos/useast2a/tos-useast2a-v-2370-euttp/oUIgAJBqA2c4JF2p8eLDDQEUmQDfCATAiMCUE4/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThUWw_VXq8Zmo&mime_type=audio_mpeg&rc=NmQ7Mzk8PDVmNmZlMzU1O0BpMzs4dHg5cmpyZTMzZjU8NUBjLi4zYC0yXmIxMjQ0LTFeYSNjamYxMmQ0MWFhLS1kMTNzcw%3D%3D&vvpl=1&l=2026123000302738FA68E0328FC8594F7F&btag=e070b8000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/e41617aab544bb0c0fd947b4da21c093~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=66980b86&x-expires=1798761600&x-signature=o7DqHAaw8%2BWLgEDUsOAiWfBRkAU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/e41617aab544bb0c0fd947b4da21c093~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=882ad52c&x-expires=1798761600&x-signature=ruA6Y3hGX%2Fg5hQTefW%2BRHndFgEM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/e41617aab544bb0c0fd947b4da21c093~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=a682aa28&x-expires=1798761600&x-signature=z%2BSseCGuUa1bV5koj4tQjqu2JBE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "authorName": "maxkd",
+    "original": true,
+    "private": false,
+    "duration": 16,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 16.483,
+      "preciseShootDuration": 16.483,
+      "preciseAuditionDuration": 16.483,
+      "preciseVideoDuration": 16.483
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 16
+  },
+  "challenges": [
+    {
+      "id": "115724",
+      "title": "claude",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "37587917",
+      "title": "anthropic",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "183145",
+      "title": "ai",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "229207",
+      "title": "fyp",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "7383029286066159649",
+      "title": "claudesonnet",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 5575,
+    "shareCount": 755,
+    "commentCount": 99,
+    "playCount": 39300,
+    "collectCount": "1034"
+  },
+  "statsV2": {
+    "diggCount": "5575",
+    "shareCount": "755",
+    "commentCount": "99",
+    "playCount": "39300",
+    "collectCount": "1034",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 952,
+      "end": 959,
+      "hashtagId": "115724",
+      "hashtagName": "claude",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 960,
+      "end": 970,
+      "hashtagId": "37587917",
+      "hashtagName": "anthropic",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 971,
+      "end": 974,
+      "hashtagId": "183145",
+      "hashtagName": "ai",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 975,
+      "end": 979,
+      "hashtagId": "229207",
+      "hashtagName": "fyp",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 980,
+      "end": 993,
+      "hashtagId": "7383029286066159649",
+      "hashtagName": "claudesonnet",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 9841,
+    "followingCount": 0,
+    "heart": 424600,
+    "heartCount": 424600,
+    "videoCount": 70,
+    "diggCount": 601,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=TFBevh0ddMpCschKek2kJV5pbxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=oKvsuoCFvCPI5jN9x7wgqJmNxxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 2048,
+        "imageHeight": 2048
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=TFBevh0ddMpCschKek2kJV5pbxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=oKvsuoCFvCPI5jN9x7wgqJmNxxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 2048,
+      "imageHeight": 2048
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=TFBevh0ddMpCschKek2kJV5pbxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c771ff5efdb47f49bef89a4c9433d7d~tplv-photomode-image.jpeg?dr=9616&x-expires=1798761600&x-signature=oKvsuoCFvCPI5jN9x7wgqJmNxxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 2048,
+      "imageHeight": 2048
+    },
+    "title": "Press the button. Perish the sub agent."
+  },
+  "locationCreated": "CH",
+  "suggestedWords": [
+    "lev ai",
+    "subagent",
+    "Claude Safeguards For AI Agents",
+    "agent talking to ai agent",
+    "claude monet",
+    "Anthropic Claude Post Quantum Security",
+    "ai character",
+    "ai filter on art",
+    "Anthropic Adds Safeguards To Claude",
+    "Anthropic Claude Conjectures Grants"
+  ],
+  "contents": [
+    {
+      "desc": "Disclaimer: !the ss from vogel is not a real session!!. I’ve got inspired by his post bc I found it funny.",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": " But the context is that Ai models like claude opus/fable spawn in subagents to do certain work for them. Basically subagents are helpful in a way where they don’t pollute the context window of the parenting agent. Specifically in Claude code if you choose your parenting agent to be fable it will by default choose fable subagents, but it’s way cheaper to configure it so that the parenting agent chooses cheaper models like sonnet. Which is usually what people configure it to anyway. Usually subagents only communicate with their parenting agent, subagents could probably only communicate through shared files or triggering commands for you to approve. Eitherway it’s a fun scenario to imagine, a subagent bypassing its manager to get to the ceo. This image has sonnet drawn as an “anime” girl, that’s very excited to interact with the user. #claude #anthropic #ai #fyp #claudesonnet ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 845,
+          "end": 852,
+          "hashtagId": "115724",
+          "hashtagName": "claude",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 853,
+          "end": 863,
+          "hashtagId": "37587917",
+          "hashtagName": "anthropic",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 864,
+          "end": 867,
+          "hashtagId": "183145",
+          "hashtagName": "ai",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 868,
+          "end": 872,
+          "hashtagId": "229207",
+          "hashtagName": "fyp",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 873,
+          "end": 886,
+          "hashtagId": "7383029286066159649",
+          "hashtagName": "claudesonnet",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "titleLanguage": "en",
+  "titleTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "9841",
+    "followingCount": "0",
+    "heart": "424600",
+    "heartCount": "424600",
+    "videoCount": "70",
+    "diggCount": "601",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "kedr.bit",
+  "date": "2026-11-20T14:51:43",
+  "post_type": "image"
+}
