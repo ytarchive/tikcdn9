@@ -1,0 +1,322 @@
+{
+  "id": "7722790834093034773",
+  "desc": "Your update has said 99% for ten minutes. It's probably not stuck. The bar counts jobs, not minutes. ⏳ A progress bar looks like a clock, but many of them are really a tally. The installer has a list of jobs, and the bar moves each time one is ticked off. If job 1 is copying a tiny icon and job 100 is rebuilding a database, both can move the bar by the same amount. Why the last bit drags: 📦 Unpacking: small downloads open into thousands of files 🔍 Checking: making sure nothing arrived damaged 🧹 Tidying up: removing old versions, updating settings 🐌 Your disk, memory and network all change speed as you go One Microsoft blog describes a Windows 95 installer whose bar reached about 90% in the first tenth of the install, then spent the other nine tenths on the last 10%. 💡 Tip: before you force a restart, look for signs of life: a disk light, a fan, a changing message. Cutting the power in the middle of a system update can leave the computer unable to start. What's the longest you've watched a bar sit at 99%? ⏳ #progressbar #windowsupdate #techsupport #techexplained #techtips",
+  "createTime": "1798405200",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7722790834093034773",
+    "height": 1024,
+    "width": 576,
+    "duration": 42,
+    "ratio": "540p",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=WqT2t6draEzYNIzH1hjOdGsh1IY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMfR5qWINrkFIgEX3juFeCADBGwRLIVs0ppAAB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=2oFVuAzMbFgdlw%2FznO%2FFdGOxYtY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "dynamicCover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=Yne7KO6pR0lbNcNwYhpkpsmAJ0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oIpDRBnTEIHQEXFgrCqAj3Nfe0pVBRCLsIB4ku/?a=1988&bti=ODszNWYuMDE6&&bt=248&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aGRkNWczO2g2OGY8aTU0Z0BpamRoPG45cjdnZjMzODgzNUAyY14uYC8vXy0xYy8wXi9eYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=1c7d6a8c51982c2f29ba6f2f8567c2e7&tk=tt_chain_token&btag=e06088000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oQYuIRFRDkpR0qmsBQDAE0LpVerg3BkCCNEjfU/?a=1988&bti=ODszNWYuMDE6&&bt=393&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aWU8NmVlaWhoOjo1OmQ8aUBpamRoPG45cjdnZjMzODgzNUBjM2NfMmAzX2ExMC8tNjNgYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=13f0f9846abdefb941c66c50a4f5d762&tk=tt_chain_token&btag=e06088000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 254847,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "lower",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "540p",
+    "subtitleInfos": [],
+    "zoomCover": {
+      "240": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1798909200&x-signature=rv5nDWQQsuy%2BaTDi60x76FP8a2A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "480": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1798909200&x-signature=8Pd%2BSM7qObZM9EVN4%2BYAgrjnP6Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "720": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1798909200&x-signature=kXyEQGoxZJWOPZM3fNZJS3MKmXI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "960": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okpEQebZkA2rGfAQAnaIAdE4uDWLIpPfWsqDAB~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1798909200&x-signature=x1%2FF8TriI9t5G%2BrwN7CCDu8ddIs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -14.7,
+      "Peak": 0.80353
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 254847,
+        "QualityType": 24,
+        "BitrateFPS": 30,
+        "GearName": "lower_540_0",
+        "PlayAddr": {
+          "DataSize": "1362608",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v29025g50000dcmdq4fog65kv94eta8g",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oIpDRBnTEIHQEXFgrCqAj3Nfe0pVBRCLsIB4ku/?a=1988&bti=ODszNWYuMDE6&&bt=248&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aGRkNWczO2g2OGY8aTU0Z0BpamRoPG45cjdnZjMzODgzNUAyY14uYC8vXy0xYy8wXi9eYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=1c7d6a8c51982c2f29ba6f2f8567c2e7&tk=tt_chain_token&btag=e06088000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oIpDRBnTEIHQEXFgrCqAj3Nfe0pVBRCLsIB4ku/?a=1988&bti=ODszNWYuMDE6&&bt=248&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aGRkNWczO2g2OGY8aTU0Z0BpamRoPG45cjdnZjMzODgzNUAyY14uYC8vXy0xYy8wXi9eYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=1c7d6a8c51982c2f29ba6f2f8567c2e7&tk=tt_chain_token&btag=e06088000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=ad21a23f29fc4503be2820cd12aafa5e&is_play_url=1&item_id=7722790834093034773&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGRhdmUuZXhwbGFpbnMzL3ZpZGVvLzc3MjI3OTA4MzQwOTMwMzQ3NzMmMjAyNjEyMzExNzA0NTdGMEEzMEZFQzY1OTVENzIyMjlDQSYxNzk4NzM2Njk3JmFlOWNjNmU3ODdkZQ&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmNhMDJjMDkzMTA5NWEwMWNjNTI0OWI5OGRhMDBiOTA5&tk=tt_chain_token&video_id=v29025g50000dcmdq4fog65kv94eta8g"
+          ],
+          "UrlKey": "v29025g50000dcmdq4fog65kv94eta8g_h264_540p_254847",
+          "FileHash": "c183c92ed12e072588e56042c1f45dcb",
+          "FileCs": "c:0-36576-d822"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 90.828, \"v960\": 93.671, \"v864\": 96.641, \"v720\": 96.33}, \"ori\": {\"v1080\": 84.363, \"v960\": 86.787, \"v864\": 88.356, \"v720\": 89.673}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 96685}, {\\\"time\\\": 2, \\\"offset\\\": 137281}, {\\\"time\\\": 3, \\\"offset\\\": 163653}, {\\\"time\\\": 4, \\\"offset\\\": 204087}, {\\\"time\\\": 5, \\\"offset\\\": 229520}, {\\\"time\\\": 10, \\\"offset\\\": 400213}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 90.828, \\\"v960\\\": 93.671, \\\"v864\\\": 96.641, \\\"v720\\\": 96.33}, \\\"ori\\\": {\\\"v1080\\\": 84.363, \\\"v960\\\": 86.787, \\\"v864\\\": 88.356, \\\"v720\\\": 89.673}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32137,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\"}"
+      }
+    ],
+    "size": "1362608",
+    "VQScore": "80.35",
+    "claInfo": {
+      "hasOriginalAudio": false,
+      "enableAutoCaption": true,
+      "captionInfos": [],
+      "noCaptionReason": 3
+    },
+    "videoID": "v29025g50000dcmdq4fog65kv94eta8g",
+    "PlayAddrStruct": {
+      "DataSize": "1362608",
+      "Width": 576,
+      "Height": 1024,
+      "Uri": "v29025g50000dcmdq4fog65kv94eta8g",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oIpDRBnTEIHQEXFgrCqAj3Nfe0pVBRCLsIB4ku/?a=1988&bti=ODszNWYuMDE6&&bt=248&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aGRkNWczO2g2OGY8aTU0Z0BpamRoPG45cjdnZjMzODgzNUAyY14uYC8vXy0xYy8wXi9eYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=1c7d6a8c51982c2f29ba6f2f8567c2e7&tk=tt_chain_token&btag=e06088000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/alisg/tos-alisg-pve-0037/oIpDRBnTEIHQEXFgrCqAj3Nfe0pVBRCLsIB4ku/?a=1988&bti=ODszNWYuMDE6&&bt=248&ft=4KJMyMzm8Zmo01m3hC4jVwzZQpWrKsd.&mime_type=video_mp4&rc=aGRkNWczO2g2OGY8aTU0Z0BpamRoPG45cjdnZjMzODgzNUAyY14uYC8vXy0xYy8wXi9eYSM1cTFzMmRjbmphLS1kLzZzcw%3D%3D&expire=1798909539&l=20261231170457F0A30FEC6595D72229CA&ply_type=2&policy=2&signature=1c7d6a8c51982c2f29ba6f2f8567c2e7&tk=tt_chain_token&btag=e06088000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=ad21a23f29fc4503be2820cd12aafa5e&is_play_url=1&item_id=7722790834093034773&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGRhdmUuZXhwbGFpbnMzL3ZpZGVvLzc3MjI3OTA4MzQwOTMwMzQ3NzMmMjAyNjEyMzExNzA0NTdGMEEzMEZFQzY1OTVENzIyMjlDQSYxNzk4NzM2Njk3JmFlOWNjNmU3ODdkZQ&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmNhMDJjMDkzMTA5NWEwMWNjNTI0OWI5OGRhMDBiOTA5&tk=tt_chain_token&video_id=v29025g50000dcmdq4fog65kv94eta8g"
+      ],
+      "UrlKey": "v29025g50000dcmdq4fog65kv94eta8g_h264_540p_254847",
+      "FileHash": "c183c92ed12e072588e56042c1f45dcb",
+      "FileCs": "c:0-36576-d822"
+    }
+  },
+  "author": {
+    "id": "7701224083375375381",
+    "shortId": "",
+    "uniqueId": "dave.explains3",
+    "nickname": "Dave Explains",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e2850c12&x-expires=1798909200&x-signature=c1uqyOcQGEW6nywtKnF5U%2Fu3EJQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bdebfba4&x-expires=1798909200&x-signature=DjwKD3oSppcY5oTVKCxq44TjD6M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=69012144&x-expires=1798909200&x-signature=9WngIggyfXZVpTeqbncKmcRQQGU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "Retired server. Replaced by the cloud.\nIT explained in 60s.\nDo not reboot.",
+    "createTime": 1793080986,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAEkaHI9exZGs_diRCA-vrl0-T_CzWF63uHEU2OFRtdjqzLd8cGgY2QutZm5lrSQco",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7722790887365151540",
+    "title": "original sound - Dave Explains",
+    "playUrl": "https://v16m.tiktokcdn-us.com/f52428feb2f237a684b4e6fa698502bd/6b36dfc3/video/tos/alisg/tos-alisg-v-27dcd7/ocuJ1LERB6ncsZQsUS1juIgQDfCfFBUoCB3rNY/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th67L_VXq8Zmo&mime_type=audio_mpeg&rc=OzhoPDMzOWQ7NjM2OmUzZkBpam41dHQ5cnJnZjMzODU8NEBjLmIyMmMwXjAxL2MxYi4vYSNfLzVtMmRzbmphLS1kMS1zcw%3D%3D&vvpl=1&l=20261231170457F0A30FEC6595D72229CA&btag=e06088000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e2850c12&x-expires=1798909200&x-signature=c1uqyOcQGEW6nywtKnF5U%2Fu3EJQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bdebfba4&x-expires=1798909200&x-signature=DjwKD3oSppcY5oTVKCxq44TjD6M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d9be3dd318fda961bf3914a8a04c3ea8~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=69012144&x-expires=1798909200&x-signature=9WngIggyfXZVpTeqbncKmcRQQGU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "authorName": "Dave Explains",
+    "original": true,
+    "private": false,
+    "duration": 42,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 42.841,
+      "preciseShootDuration": 42.841,
+      "preciseAuditionDuration": 42.841,
+      "preciseVideoDuration": 42.841
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 42
+  },
+  "challenges": [],
+  "stats": {
+    "diggCount": 10,
+    "shareCount": 1,
+    "commentCount": 0,
+    "playCount": 449,
+    "collectCount": "1"
+  },
+  "statsV2": {
+    "diggCount": "10",
+    "shareCount": "1",
+    "commentCount": "0",
+    "playCount": "449",
+    "collectCount": "1",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "0",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1798736697674",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 48,
+    "followingCount": 3,
+    "heart": 383,
+    "heartCount": 383,
+    "videoCount": 74,
+    "diggCount": 4,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "duetEnabled": true,
+  "stitchEnabled": true,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "diversificationLabels": [
+    "Software & APPs",
+    "Technology",
+    "Culture & Education & Technology"
+  ],
+  "locationCreated": "NZ",
+  "suggestedWords": [],
+  "contents": [
+    {
+      "desc": "Your update has said 99% for ten minutes. It's probably not stuck. The bar counts jobs, not minutes. ⏳",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "A progress bar looks like a clock, but many of them are really a tally. The installer has a list of jobs, and the bar moves each time one is ticked off. If job 1 is copying a tiny icon and job 100 is rebuilding a database, both can move the bar by the same amount.",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "Why the last bit drags:",
+      "textExtra": []
+    },
+    {
+      "desc": "📦 Unpacking: small downloads open into thousands of files",
+      "textExtra": []
+    },
+    {
+      "desc": "🔍 Checking: making sure nothing arrived damaged",
+      "textExtra": []
+    },
+    {
+      "desc": "🧹 Tidying up: removing old versions, updating settings",
+      "textExtra": []
+    },
+    {
+      "desc": "🐌 Your disk, memory and network all change speed as you go",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "One Microsoft blog describes a Windows 95 installer whose bar reached about 90% in the first tenth of the install, then spent the other nine tenths on the last 10%.",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "💡 Tip: before you force a restart, look for signs of life: a disk light, a fan, a changing message. Cutting the power in the middle of a system update can leave the computer unable to start.",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "What's the longest you've watched a bar sit at 99%? ⏳",
+      "textExtra": []
+    },
+    {
+      "desc": "",
+      "textExtra": []
+    },
+    {
+      "desc": "#progressbar #windowsupdate #techsupport #techexplained #techtips",
+      "textExtra": []
+    }
+  ],
+  "diversificationId": 10095,
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 118,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "48",
+    "followingCount": "3",
+    "heart": "383",
+    "heartCount": "383",
+    "videoCount": "74",
+    "diggCount": "4",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "dave.explains3",
+  "date": "2026-12-27T21:00:00",
+  "post_type": "video"
+}
